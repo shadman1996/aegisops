@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+backend/.venv/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Secrets, Keys & Local Runtime Data (NEVER commit)
+backend/data/
+*.key
+*.db
+*.db-journal
+*.db-wal
+*.pem
+.env
+.env.*
+!.env.example
+
+# Terraform State & Build Artifacts
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/build/
+terraform/crash.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
